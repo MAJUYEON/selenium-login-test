@@ -1,7 +1,7 @@
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.common.by import By
-import time
+from selenium import webdriver # 브라우저를 코드로 조작
+from selenium.webdriver.chrome.service import Service #ChromeDriver와 연결
+from selenium.webdriver.common.by import By #웹 페이지 요소(버튼, 텍스트 등) 찾기
+import time #기다리기용 (브라우저 로딩 기다릴 때)
 
 # 경로설정
 chrome_driver_path = "C:\\selenium\\chromedriver.exe"
@@ -14,7 +14,7 @@ driver = webdriver.Chrome(service=service)
 
 # -----------------------------
 # 테스트할 사이트 열기 (로그인 페이지 예제)
-driver.get("https://example.com/login")  # 실제 테스트 사이트 URL로 변경하기
+driver.get("https://example.com/login")  # 실제 테스트 사이트 URL로 변경하기 ~나중에 수정
 time.sleep(3)
 
 try:
